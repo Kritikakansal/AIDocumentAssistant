@@ -12,8 +12,6 @@ The application extracts text from the uploaded document and uses Gemini to:
 - Summarize the document
 - Generate a quiz from the document
 
-This demonstrates the basic workflow behind AI document assistants used in modern applications.
-
 ## ✨ Features
 
 ### 📄 PDF Upload
@@ -36,9 +34,9 @@ Generate a concise summary containing:
 
 Users can ask questions about the uploaded document.
 
-The AI is instructed to answer using **only the information contained in the uploaded document**.
+The AI is instructed to answer using only the information contained in the uploaded document.
 
-If the answer cannot be found in the document, the application instructs Gemini to say so instead of relying on outside knowledge.
+If the answer cannot be found in the document, the application informs the user instead of relying on outside knowledge.
 
 ### 📝 Quiz Generation
 
@@ -67,4 +65,10 @@ AIDocumentAssistant/
 ├── app.py
 ├── requirements.txt
 ├── .gitignore
-└── README.md
+├── README.md
+│
+└── screenshots/
+    ├── main-interface.png
+    ├── document-summary.png
+    ├── quiz-generation.png
+    └── question-answering.png
